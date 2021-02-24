@@ -2,3 +2,5 @@
 
 Таблицы:
 * boat
+
+![](https://vk.com/im?peers=c49_c10&sel=121444695&z=photo253905557_457248467%2Fmail1069294)

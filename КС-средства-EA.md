@@ -23,15 +23,15 @@
 
 Скрипт : 
 
-~~sdfsdfsdfsdfsdf
-sdfsdfsdfsdfsd
-fsdf
+`asdasdadasdasdadada
+dadas
+das
+da
 sd
-fsd
-fsd
-f
+as
+d
+asdasd
+as
+da
 sd
-fsd
-f
-sd
-f ~~
+asd`adawqwadsdasdqwd``

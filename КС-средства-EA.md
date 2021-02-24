@@ -23,15 +23,110 @@
 
 Скрипт : 
 
-`asdasdadasdasdadada
-dadas
-das
-da
-sd
-as
-d
-asdasd
-as
-da
-sd
-asd`adawqwadsdasdqwd``
+`SET FOREIGN_KEY_CHECKS=0
+; 
+/* Drop Tables */
+
+DROP TABLE IF EXISTS `boat` CASCADE
+;
+
+DROP TABLE IF EXISTS `catch` CASCADE
+;
+
+DROP TABLE IF EXISTS `fishman` CASCADE
+;
+
+DROP TABLE IF EXISTS `team` CASCADE
+;
+
+/* Create Tables */
+
+CREATE TABLE `boat`
+(
+	`id_boat` INT NOT NULL AUTO_INCREMENT,
+	`type` VARCHAR(30) NOT NULL,
+	`displacement` INT NOT NULL,
+	`date_of_construction` DATE NOT NULL,
+	`name` VARCHAR(30) NOT NULL,
+	CONSTRAINT `PK_boat` PRIMARY KEY (`id_boat` ASC)
+)
+
+;
+
+CREATE TABLE `catch`
+(
+	`release_date` DATE NOT NULL,
+	`id_fishman` INT NOT NULL,
+	`id_boat` INT NOT NULL,
+	`return_date` DATE NOT NULL,
+	`weight_` DOUBLE(10,3) NOT NULL,
+	CONSTRAINT `PK_catch` PRIMARY KEY (`release_date` ASC)
+)
+
+;
+
+CREATE TABLE `fishman`
+(
+	`id_fishman` INT NOT NULL AUTO_INCREMENT,
+	`full_name` VARCHAR(100) NOT NULL,
+	`address` VARCHAR(50) NULL,
+	`telephone` VARCHAR(20) NULL,
+	`gender` VARCHAR(3) NOT NULL,
+	CONSTRAINT `PK_fishman` PRIMARY KEY (`id_fishman` ASC)
+)
+
+;
+
+CREATE TABLE `team`
+(
+	`id_boat` INT NOT NULL,
+	`id_fishman` INT NOT NULL,
+	`position` VARCHAR(30) NULL,
+	`date_of_receipt` DATE NULL,
+	`date_of_deduction` DATE NULL
+)
+
+;
+
+/* Create Primary Keys, Indexes, Uniques, Checks */
+
+ALTER TABLE `catch` 
+ ADD INDEX `IXFK_catch_boat` (`id_boat` ASC)
+;
+
+ALTER TABLE `catch` 
+ ADD INDEX `IXFK_catch_fishman` (`id_fishman` ASC)
+;
+
+ALTER TABLE `team` 
+ ADD INDEX `IXFK_team_boat` (`id_boat` ASC)
+;
+
+ALTER TABLE `team` 
+ ADD INDEX `IXFK_team_fishman` (`id_fishman` ASC)
+;
+
+/* Create Foreign Key Constraints */
+
+ALTER TABLE `catch` 
+ ADD CONSTRAINT `FK_catch_boat`
+	FOREIGN KEY (`id_boat`) REFERENCES `boat` (`id_boat`) ON DELETE Restrict ON UPDATE Restrict
+;
+
+ALTER TABLE `catch` 
+ ADD CONSTRAINT `FK_catch_fishman`
+	FOREIGN KEY (`id_fishman`) REFERENCES `fishman` (`id_fishman`) ON DELETE Restrict ON UPDATE Restrict
+;
+
+ALTER TABLE `team` 
+ ADD CONSTRAINT `FK_team_boat`
+	FOREIGN KEY (`id_boat`) REFERENCES `boat` (`id_boat`) ON DELETE Restrict ON UPDATE Restrict
+;
+
+ALTER TABLE `team` 
+ ADD CONSTRAINT `FK_team_fishman`
+	FOREIGN KEY (`id_fishman`) REFERENCES `fishman` (`id_fishman`) ON DELETE Restrict ON UPDATE Restrict
+;
+
+SET FOREIGN_KEY_CHECKS=1
+; ~~~~`

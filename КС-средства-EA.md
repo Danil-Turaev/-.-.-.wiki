@@ -3,4 +3,4 @@
 Таблицы:
 * boat
 
-![](https://vk.com/im?peers=c49_c10&sel=121444695&z=photo253905557_457248467%2Fmail1069294)
+![](https://sun9-46.userapi.com/impg/8QURzrExDQrkaNWxcz_umNdPIn35qO3vlluLhQ/h-ITcWwbjPY.jpg?size=1102x178&quality=96&proxy=1&sign=cc1f4b25fa6ef7f44e8ef31139ea1eeb&type=album)

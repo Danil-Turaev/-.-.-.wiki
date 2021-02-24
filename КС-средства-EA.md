@@ -16,3 +16,22 @@
 * team
 
 ![](https://sun9-56.userapi.com/impg/1FKNveBz5tLxh6LHi1lVPJE1wFmdI6j30N7cmA/z1yYN5LKgWw.jpg?size=1099x177&quality=96&proxy=1&sign=a9c867ae6772faac39cc9dcddd750129&type=album)
+
+* Схема
+
+![](https://sun9-33.userapi.com/impg/MEgr3F7zKhw9PjuXPJETLpltGeJ-FxZ1TatvpQ/DV_IyFRoMrE.jpg?size=428x425&quality=96&proxy=1&sign=0896121c49746e9024836b6eab703902&type=album)
+
+Скрипт : 
+
+~~sdfsdfsdfsdfsdf
+sdfsdfsdfsdfsd
+fsdf
+sd
+fsd
+fsd
+f
+sd
+fsd
+f
+sd
+f ~~

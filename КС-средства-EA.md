@@ -23,7 +23,7 @@
 
 Скрипт : 
 
-'~~~~ SET FOREIGN_KEY_CHECKS=0
+~~~~SET FOREIGN_KEY_CHECKS=0
 ; 
 /* Drop Tables */
 
@@ -129,4 +129,4 @@ ALTER TABLE `team`
 ;
 
 SET FOREIGN_KEY_CHECKS=1
-; ~~~~'
+; ~~~~
